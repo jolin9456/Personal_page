@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6b422d">
+  <title>吳佳蓉｜個人介紹</title>
+  <style>
+    :root {
+      --coffee: #4b3025;
+      --brown: #76513b;
+      --caramel: #b87545;
+      --terracotta: #c77b55;
+      --cream: #f7efe4;
+      --paper: #fffaf3;
+      --ink: #38271f;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.8;
+    }
+    header {
+      min-height: 78vh;
+      display: grid;
+      place-items: center;
+      padding: 72px 24px;
+      text-align: center;
+      color: var(--paper);
+      background:
+        radial-gradient(circle at 15% 20%, rgba(222,164,112,.22) 0 9%, transparent 9.5%),
+        radial-gradient(circle at 85% 75%, rgba(222,164,112,.18) 0 13%, transparent 13.5%),
+        linear-gradient(135deg, #3d291f, #76513b 58%, #a96d47);
+    }
+    .hero { max-width: 760px; }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 17px;
+      border: 1px solid rgba(255,250,243,.55);
+      border-radius: 999px;
+      letter-spacing: .18em;
+      font-size: .8rem;
+    }
+    h1 { margin: 22px 0 10px; font-size: clamp(2.8rem, 8vw, 5.4rem); letter-spacing: .08em; }
+    .hero p { margin: 0 auto; max-width: 540px; color: #f4e5d5; font-size: 1.1rem; }
+    .hero-line { width: 64px; height: 3px; margin: 28px auto; background: #e1ad7d; border-radius: 9px; }
+    nav { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 34px; }
+    nav a { color: #fff4e8; text-decoration: none; font-size: .95rem; }
+    nav a:hover { color: #f0c49b; }
+    main { width: min(100% - 40px, 980px); margin: -44px auto 70px; position: relative; }
+    section {
+      margin: 22px 0;
+      padding: clamp(26px, 5vw, 48px);
+      border: 1px solid #ead9c7;
+      border-radius: 22px;
+      background: var(--paper);
+      box-shadow: 0 14px 36px rgba(74, 48, 35, .07);
+    }
+    .section-kicker { color: var(--caramel); font-size: .78rem; font-weight: 700; letter-spacing: .2em; }
+    h2 { margin: 4px 0 18px; color: var(--coffee); font-size: clamp(1.55rem, 4vw, 2rem); }
+    .intro { max-width: 680px; margin: 0; font-size: 1.05rem; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .card {
+      padding: 25px;
+      border-radius: 16px;
+      background: #f4e7d8;
+      border-bottom: 4px solid var(--caramel);
+    }
+    .card .symbol { font-size: 1.8rem; }
+    .card h3 { margin: 8px 0 5px; color: var(--coffee); font-size: 1.2rem; }
+    .card p { margin: 0; color: #6e5546; }
+    .quote {
+      padding: 24px;
+      border-left: 4px solid var(--terracotta);
+      border-radius: 0 14px 14px 0;
+      background: #f8eee3;
+      color: #654735;
+      font-size: 1.05rem;
+    }
+    footer { padding: 28px 20px 40px; text-align: center; color: #806653; font-size: .9rem; }
+    @media (max-width: 620px) {
+      header { min-height: 70vh; }
+      .cards { grid-template-columns: 1fr; }
+      nav { gap: 18px; }
+      main { width: min(100% - 28px, 980px); }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="hero">
+      <span class="eyebrow">HELLO · NICE TO MEET YOU</span>
+      <h1>我是吳佳蓉</h1>
+      <div class="hero-line"></div>
+      <p>喜歡用美食療癒生活，也享受追劇時光。<br>用耐心與愛心，陪伴孩子快樂成長。</p>
+      <nav aria-label="主要導覽">
+        <a href="#about">關於我</a>
+        <a href="#interests">我的興趣</a>
+        <a href="#strengths">我的專長</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <span class="section-kicker">ABOUT ME</span>
+      <h2>關於我</h2>
+      <p class="intro">你好！我是吳佳蓉。生活中，我喜歡探索美食、享受追劇的樂趣；在照顧孩子的過程中，我重視耐心、細心與陪伴，希望讓每個孩子都能在安心、溫暖的環境中自在成長。</p>
+    </section>
+
+    <section id="interests">
+      <span class="section-kicker">MY INTERESTS</span>
+      <h2>我的興趣</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="symbol" aria-hidden="true">📺</div>
+          <h3>追劇</h3>
+          <p>享受不同故事帶來的感動，在劇情中放鬆心情、體驗不同人生。</p>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">🍳</div>
+          <h3>做美食</h3>
+          <p>喜歡親手準備料理，用香氣與美味分享生活中的小幸福。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="strengths">
+      <span class="section-kicker">WHAT I DO WELL</span>
+      <h2>我的專長</h2>
+      <div class="quote">擅長管理與照顧兒童，能用耐心與細心留意孩子的需求，並協助安排日常活動、建立良好生活習慣，陪伴孩子在安全、有愛的環境中學習與成長。</div>
+    </section>
+  </main>
+
+  <footer>© 2026 吳佳蓉 · 用溫暖的棕色調，記錄我的生活與熱愛</footer>
+</body>
+</html>
