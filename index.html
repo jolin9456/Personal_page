@@ -47,6 +47,23 @@
     }
     h1 { margin: 22px 0 10px; font-size: clamp(2.8rem, 8vw, 5.4rem); letter-spacing: .08em; }
     .hero p { margin: 0 auto; max-width: 540px; color: #f4e5d5; font-size: 1.1rem; }
+    /* Animista: slide-tl */
+    .slide-tl {
+      animation: slide-tl 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+    }
+    @keyframes slide-tl {
+      0% {
+        transform: translateY(0) translateX(0);
+      }
+      100% {
+        transform: translateY(-100px) translateX(-100px);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .slide-tl {
+        animation: none;
+      }
+    }
     .hero-line { width: 64px; height: 3px; margin: 28px auto; background: #e1ad7d; border-radius: 9px; }
     nav { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 34px; }
     nav a { color: #fff4e8; text-decoration: none; font-size: .95rem; }
@@ -96,7 +113,7 @@
       <span class="eyebrow">HELLO · NICE TO MEET YOU</span>
       <h1>我是吳佳蓉</h1>
       <div class="hero-line"></div>
-      <p>喜歡用美食療癒生活，也享受追劇時光。</p>
+      <p class="slide-tl">喜歡用美食療癒生活，也享受追劇時光。</p>
       <nav aria-label="主要導覽">
         <a href="#about">關於我</a>
         <a href="#interests">我的興趣</a>
