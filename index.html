@@ -45,7 +45,10 @@
       letter-spacing: .18em;
       font-size: .8rem;
     }
-    h1 { margin: 22px 0 10px; font-size: clamp(2.8rem, 8vw, 5.4rem); letter-spacing: .08em; }
+    .hero-name { display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: wrap; margin: 22px 0 10px; }
+    h1 { margin: 0; font-size: clamp(2.8rem, 8vw, 5.4rem); letter-spacing: .08em; }
+    .hero-photo { width: 124px; height: 124px; object-fit: cover; border: 5px solid #f1dfcb; border-radius: 50%; box-shadow: 0 8px 22px rgba(30, 18, 12, .25); }
+    @media (max-width: 620px) { .hero-photo { width: 96px; height: 96px; } }
     .hero p { margin: 0 auto; max-width: 540px; color: #f4e5d5; font-size: 1.1rem; }
     /* Animista-style: slide-right */
     .slide-right {
@@ -86,7 +89,6 @@
     .section-kicker { color: var(--caramel); font-size: .78rem; font-weight: 700; letter-spacing: .2em; }
     h2 { margin: 4px 0 18px; color: var(--coffee); font-size: clamp(1.55rem, 4vw, 2rem); }
     .intro { max-width: 680px; margin: 0; font-size: 1.05rem; }
-    .about-photo { display: block; width: min(100%, 560px); max-height: 380px; object-fit: cover; margin: 26px auto 0; border-radius: 18px; border: 5px solid #f1dfcb; box-shadow: 0 12px 28px rgba(74, 48, 35, .12); }
     .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     .card {
       padding: 25px;
@@ -118,7 +120,10 @@
   <header id="top">
     <div class="hero">
       <span class="eyebrow">HELLO · NICE TO MEET YOU</span>
-      <h1>我是吳佳蓉</h1>
+      <div class="hero-name">
+        <h1>我是吳佳蓉</h1>
+        <img class="hero-photo" src="./地瓜.jfif" alt="地瓜料理照片">
+      </div>
       <div class="hero-line"></div>
       <p class="slide-right">喜歡用美食療癒生活，也享受追劇時光</p>
       <nav aria-label="主要導覽">
@@ -134,7 +139,6 @@
       <span class="section-kicker">ABOUT ME</span>
       <h2>關於我</h2>
       <p class="intro">你好！我是吳佳蓉。生活中，我喜歡追劇，也熱愛料理與烘焙。從挑選食材、研究做法到完成一道美味料理或甜點，每個過程都讓我充滿樂趣；我也喜歡把親手製作的美食分享給身邊的人，讓生活多一點溫暖與幸福。</p>
-      <img class="about-photo" src="./地瓜.jfif" alt="地瓜料理照片">
     </section>
 
     <section id="interests">
